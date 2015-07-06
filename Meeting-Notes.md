@@ -1,0 +1,1 @@
+We hosted daily stand up meetings and added the notes to the repository as evidence of an agile iterative approach (play 4), Using data to drive decisions(play 12) and assign one leader(play 6)
